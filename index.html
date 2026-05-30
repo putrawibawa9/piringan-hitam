@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Putra Vinyl - Toko Piringan Hitam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#beranda" aria-label="Putra Vinyl">
+        <span class="brand-mark"></span>
+        <span>Putra Vinyl</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#koleksi">Koleksi</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <button class="cart-button" type="button" aria-label="Lihat keranjang">
+        <span class="cart-icon" aria-hidden="true"></span>
+        <span id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="beranda" aria-label="Putra Vinyl">
+        <img class="hero-image" src="assets/hero-vinyl-shop.png" alt="Etalase toko piringan hitam dengan turntable dan koleksi vinyl" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Original press, reissue, dan audio gear pilihan</p>
+          <h1>Putra Vinyl</h1>
+          <p class="hero-copy">
+            Toko piringan hitam untuk pendengar yang menikmati bunyi hangat, sampul album yang hidup, dan ritual memutar musik pelan-pelan.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#koleksi">Belanja Koleksi</a>
+            <a class="secondary-action" href="#layanan">Cek Layanan</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="store-strip" aria-label="Sorotan toko">
+        <div>
+          <strong>450+</strong>
+          <span>rilisan siap kirim</span>
+        </div>
+        <div>
+          <strong>VG+ ke atas</strong>
+          <span>grading jelas</span>
+        </div>
+        <div>
+          <strong>24 jam</strong>
+          <span>packing aman</span>
+        </div>
+      </section>
+
+      <section class="section" id="koleksi">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Koleksi terbaru</p>
+            <h2>Piringan pilihan minggu ini</h2>
+          </div>
+          <div class="filters" aria-label="Filter genre">
+            <button class="filter-button is-active" type="button" data-filter="all">Semua</button>
+            <button class="filter-button" type="button" data-filter="Jazz">Jazz</button>
+            <button class="filter-button" type="button" data-filter="Rock">Rock</button>
+            <button class="filter-button" type="button" data-filter="Soul">Soul</button>
+            <button class="filter-button" type="button" data-filter="Indo">Indo</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="feature-band" id="layanan">
+        <div class="feature-copy">
+          <p class="eyebrow">Untuk kolektor</p>
+          <h2>Kurasi rapih, kondisi transparan, pengiriman aman.</h2>
+          <p>
+            Setiap record dicek visual, dibersihkan, lalu dikemas dengan inner sleeve dan mailer tebal. Kamu bisa minta video cek suara sebelum checkout.
+          </p>
+        </div>
+        <div class="service-list" aria-label="Layanan toko">
+          <article>
+            <span>01</span>
+            <h3>Grading jujur</h3>
+            <p>Detail kondisi media dan cover ditulis jelas agar tidak ada kejutan saat paket tiba.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Reservasi album</h3>
+            <p>Simpan item incaran selama 12 jam saat kamu menimbang rilisan lain.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Trade-in</h3>
+            <p>Tukar tambah koleksi lama untuk upgrade pressing atau genre baru.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletter" id="kontak">
+        <div>
+          <p class="eyebrow">Masuk daftar crate digger</p>
+          <h2>Dapatkan kabar drop baru sebelum habis.</h2>
+        </div>
+        <form class="subscribe-form">
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" type="email" placeholder="email@contoh.com" required />
+          <button type="submit">Gabung</button>
+        </form>
+      </section>
+    </main>
+
+    <aside class="cart-panel" aria-live="polite">
+      <div class="cart-panel-header">
+        <strong>Keranjang</strong>
+        <span id="cartTotal">Rp0</span>
+      </div>
+      <ul id="cartItems"></ul>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
